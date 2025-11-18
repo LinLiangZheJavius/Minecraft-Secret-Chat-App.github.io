@@ -1,0 +1,61 @@
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-height: 100%;
+    background: linear-gradient(lime,rgb(4, 61, 4));
+}
+
+.header {
+    background-color: red;
+}
+
+.header h1 {
+    color: lime;
+    text-align: center;
+    font-family: 'Press Start 2P', cursive;
+    font-size: 25px;
+    margin-top: 20px;
+}
+
+.header button {
+    display: block;
+    margin: auto;
+    height: fit-content;
+    width: fit-content;
+    font-size: 25px;
+    padding: 15px;
+    color: turquoise;
+    background-color: black;
+    border-radius: 15px;
+    font-family: 'Press Start 2P', cursive;
+}
+
+.note {
+    width: 200px;
+    height: 200px;
+    background-color: red;
+    border: solid 14px lime;
+    position: absolute;
+}
+
+.toolbar {
+    background-color: turquoise;
+    text-align: right;
+}
+
+.toolbar span
+{
+    font-size: 20px;
+    margin-right: 8px;
+    font-family: 'Press Start 2P', cursive;
+    color: red;
+}
+
+.editable {
+    overflow-y: scroll;
+    height: 85%;
+}
